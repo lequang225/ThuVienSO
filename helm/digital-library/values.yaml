@@ -1,0 +1,30 @@
+image:
+  repository: 040954566426.dkr.ecr.ap-southeast-1.amazonaws.com/do2606/lbquang
+  pullPolicy: IfNotPresent
+
+backend:
+  image:
+    tag: library-backend
+  port: 4000
+
+frontend:
+  image:
+    tag: library-frontend
+  port: 80
+
+db:
+  host: postgesql-postgresql.lbquang-ns.svc.cluster.local
+  port: "5432"
+  name: library_simple
+
+existingSecretName: library-secret
+
+storage:
+  className: auto-ebs-sc
+  size: 10Gi
+  mountPath: /app/uploads
+
+ingress:
+  host: do2606-lbquang-library.do2606.click
+  groupName: alb-do2606-group
+  certificateArn: arn:aws:acm:ap-southeast-1:040954566426:certificate/f6e36f3a-9a5e-48fe-80d2-5940109c0590

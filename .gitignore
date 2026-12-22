@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Build output
+dist/
+*/dist/
+
+# Environment & secrets
+.env
+.env.*
+*.env
+
+# Local uploaded files & logs
+backend/docs/
+backend/covers/
+backend/uploads/
+docs/
+covers/
+uploads/
+*.log
+npm-debug.log*
+
+# Terraform
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/*.tfvars
+*.tfstate
+*.tfstate.*
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/

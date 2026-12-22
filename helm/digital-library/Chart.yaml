@@ -1,0 +1,6 @@
+apiVersion: v2
+name: digital-library
+description: Helm chart cho du an Thu Vien So tren ha tang do2606
+type: application
+version: 0.1.0
+appVersion: "1.0.0"
