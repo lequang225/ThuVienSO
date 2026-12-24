@@ -17,6 +17,9 @@ const uploadFields = upload.fields([
 const app = express();
 app.use(cors());
 app.use(express.json());
+app.get('/api/health', (req, res) => {
+  res.status(200).json({ status: 'ok' });
+});
 
 function buildSamplePdf(title, author) {
   const safeTitle = String(title || 'Tai lieu thu vien so').replace(/[^\x20-\x7E]/g, '?');
